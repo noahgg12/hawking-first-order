@@ -1,0 +1,21 @@
+quantity,unit,center,radius
+luminosity,1/M^2,7.4386869382e-05,2.55e-14
+change of its logarithm,lambda,-1.3639571575e-03,1.66e-06
+degree 0: share,,9.0075540337e-01,3.49e-10
+degree 0: change,lambda,-1.4283822773e-03,1.80e-06
+degree 1: share,,9.6603984764e-02,4.20e-11
+degree 1: change,lambda,-7.8629110269e-04,3.38e-07
+degree 2: share,,2.5949838449e-03,1.16e-11
+degree 2: change,lambda,-5.2313340635e-04,2.35e-07
+degree 3: share,,4.4988295875e-05,1.49e-11
+degree 3: change,lambda,-3.8963129170e-04,4.11e-06
+quanta per time,1/M,6.6485386850e-04,1.05e-13
+change of its logarithm,lambda,-2.0144322507e-03,5.28e-06
+degree 0: share,,9.5689771917e-01,1.91e-10
+degree 0: change,lambda,-2.0643066680e-03,5.50e-06
+degree 1: share,,4.2415977143e-02,8.30e-12
+degree 1: change,lambda,-9.1264040447e-04,4.27e-07
+degree 2: share,,6.7795651483e-04,9.67e-13
+degree 2: change,lambda,-5.7218500221e-04,3.58e-07
+degree 3: share,,8.2573119190e-06,1.18e-12
+degree 3: change,lambda,-4.1517145752e-04,3.62e-06

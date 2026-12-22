@@ -1,0 +1,170 @@
+hawking:
+  type: article
+  title: Particle creation by black holes
+  author: Hawking, S. W.
+  date: 1975
+  page-range: 199
+  serial-number: { doi: 10.1007/BF02345020 }
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 43 }
+fh:
+  type: article
+  title: On the derivation of Hawking radiation associated with the formation of a black hole
+  author: ["Fredenhagen, K.", "Haag, R."]
+  date: 1990
+  page-range: 273
+  serial-number: { doi: 10.1007/BF02096757 }
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 127 }
+g2:
+  type: web
+  title: "Open Quantum Problems, problem G2: Hawking effect for interacting fields"
+  url: { value: "https://open-quantum-problems.vercel.app/p/G2", date: 2026-12-22 }
+gms:
+  type: article
+  title: Universality of the Unruh state
+  author: ["Gralla, S. E.", "Mizuno, M.", "Salamat, S."]
+  date: 2026
+  url: "https://arxiv.org/abs/2612.17146"
+alford:
+  type: article
+  title: A rigorous study of Hawking radiation on collapsing charged spherically symmetric spacetimes
+  author: Alford, F.
+  date: 2023
+  url: "https://arxiv.org/abs/2309.03022"
+bg:
+  type: article
+  title: Hawking effect for a toy model of interacting fermions
+  author: ["Bouvier, P.", "Gérard, C."]
+  date: 2015
+  page-range: 1191
+  url: "https://arxiv.org/abs/1310.1279"
+  parent: { type: periodical, title: Ann. Henri Poincaré, volume: 16 }
+lu:
+  type: article
+  title: Effects of a λφ⁴ interaction on black-hole evaporation in two dimensions
+  author: ["Leahy, D. A.", "Unruh, W. G."]
+  date: 1983
+  page-range: 694
+  parent: { type: periodical, title: Phys. Rev. D, volume: 28 }
+cmp:
+  type: article
+  title: "Tunnelling black-hole radiation with φ³ self-interaction: one-loop computation for Rindler Killing horizons"
+  author: ["Collini, G.", "Moretti, V.", "Pinamonti, N."]
+  date: 2014
+  page-range: 217
+  url: "https://arxiv.org/abs/1302.5253"
+  parent: { type: periodical, title: Lett. Math. Phys., volume: 104 }
+agp:
+  type: article
+  title: Hawking radiation and secularly growing loop corrections
+  author: ["Akhmedov, E. T.", "Godazgar, H.", "Popov, F. K."]
+  date: 2016
+  page-range: 024029
+  url: "https://arxiv.org/abs/1508.07500"
+  parent: { type: periodical, title: Phys. Rev. D, volume: 93 }
+sv:
+  type: article
+  title: Passivity and microlocal spectrum condition
+  author: ["Sahlmann, H.", "Verch, R."]
+  date: 2000
+  page-range: 705
+  url: "https://arxiv.org/abs/math-ph/0002021"
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 214 }
+hw1:
+  type: article
+  title: Local Wick polynomials and time ordered products of quantum fields in curved spacetime
+  author: ["Hollands, S.", "Wald, R. M."]
+  date: 2001
+  page-range: 289
+  url: "https://arxiv.org/abs/gr-qc/0103074"
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 223 }
+dmp:
+  type: article
+  title: Rigorous construction and Hadamard property of the Unruh state in Schwarzschild spacetime
+  author: ["Dappiaggi, C.", "Moretti, V.", "Pinamonti, N."]
+  date: 2011
+  page-range: 355
+  url: "https://arxiv.org/abs/0907.1034"
+  parent: { type: periodical, title: Adv. Theor. Math. Phys., volume: 15 }
+tataru:
+  type: article
+  title: Local decay of waves on asymptotically flat stationary space-times
+  author: Tataru, D.
+  date: 2013
+  page-range: 361
+  url: "https://arxiv.org/abs/0910.5290"
+  parent: { type: periodical, title: Amer. J. Math., volume: 135 }
+aronson:
+  type: article
+  title: Bounds for the fundamental solution of a parabolic equation
+  author: Aronson, D. G.
+  date: 1967
+  page-range: 890
+  parent: { type: periodical, title: Bull. Amer. Math. Soc., volume: 73 }
+radzikowski:
+  type: article
+  title: Micro-local approach to the Hadamard condition in quantum field theory on curved space-time
+  author: Radzikowski, M. J.
+  date: 1996
+  page-range: 529
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 179 }
+hormander:
+  type: book
+  title: The Analysis of Linear Partial Differential Operators I
+  author: Hörmander, L.
+  date: 1983
+  publisher: Springer
+candelas:
+  type: article
+  title: Vacuum polarization in Schwarzschild spacetime
+  author: Candelas, P.
+  date: 1980
+  page-range: 2185
+  parent: { type: periodical, title: Phys. Rev. D, volume: 21 }
+ch:
+  type: article
+  title: Vacuum ⟨φ²⟩ in Schwarzschild spacetime
+  author: ["Candelas, P.", "Howard, K. W."]
+  date: 1984
+  page-range: 1618
+  parent: { type: periodical, title: Phys. Rev. D, volume: 29 }
+tch:
+  type: article
+  title: Evaporation of a Kerr black hole by emission of scalar and higher spin particles
+  author: ["Taylor, B. E.", "Chambers, C. M.", "Hiscock, W. A."]
+  date: 1998
+  page-range: 044012
+  url: "https://arxiv.org/abs/gr-qc/9801044"
+  parent: { type: periodical, title: Phys. Rev. D, volume: 58 }
+wilson:
+  type: article
+  title: Power-law approach of the stress-energy tensor to the Unruh state after gravitational collapse
+  author: Wilson, M.
+  date: 2026
+  url: "https://arxiv.org/abs/2604.26840"
+emelyanov:
+  type: article
+  title: "Near-horizon physics of an evaporating black hole: One-loop effects in the λΦ⁴-theory"
+  author: Emelyanov, S.
+  date: 2016
+  url: "https://arxiv.org/abs/1608.05318"
+cy:
+  type: article
+  title: A lower bound for the heat kernel
+  author: ["Cheeger, J.", "Yau, S.-T."]
+  date: 1981
+  page-range: 465
+  parent: { type: periodical, title: Commun. Pure Appl. Math., volume: 34 }
+trefethen:
+  type: book
+  title: Approximation Theory and Approximation Practice
+  author: Trefethen, L. N.
+  date: 2013
+  publisher: SIAM
+arb:
+  type: article
+  title: "Arb: efficient arbitrary-precision midpoint-radius interval arithmetic"
+  author: Johansson, F.
+  date: 2017
+  page-range: 1281
+  url: "https://arxiv.org/abs/1611.02831"
+  parent: { type: periodical, title: IEEE Trans. Comput., volume: 66 }
